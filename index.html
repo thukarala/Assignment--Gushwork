@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gushwork Assignment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sticky Header (appears on scroll) -->
+    <header id="sticky-header" class="sticky-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Gushwork</div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav id="main-nav" class="main-nav">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">Gushwork</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="menu-toggle" id="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Welcome to Gushwork</h1>
+                <p>Create amazing web experiences with responsive design</p>
+                <button class="cta-button">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Carousel Section -->
+    <section id="carousel-section" class="carousel-section">
+        <div class="container">
+            <h2>Our Portfolio</h2>
+            <div class="carousel-wrapper">
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <div class="carousel-image-wrapper">
+                                <img src="https://picsum.photos/800/600?random=1" alt="Project 1" class="carousel-image">
+                                <div class="zoom-preview"></div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="carousel-image-wrapper">
+                                <img src="https://picsum.photos/800/600?random=2" alt="Project 2" class="carousel-image">
+                                <div class="zoom-preview"></div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="carousel-image-wrapper">
+                                <img src="https://picsum.photos/800/600?random=3" alt="Project 3" class="carousel-image">
+                                <div class="zoom-preview"></div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="carousel-image-wrapper">
+                                <img src="https://picsum.photos/800/600?random=4" alt="Project 4" class="carousel-image">
+                                <div class="zoom-preview"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control prev" id="prev-btn" aria-label="Previous slide">❮</button>
+                <button class="carousel-control next" id="next-btn" aria-label="Next slide">❯</button>
+            </div>
+            <div class="carousel-indicators">
+                <button class="indicator active" data-index="0"></button>
+                <button class="indicator" data-index="1"></button>
+                <button class="indicator" data-index="2"></button>
+                <button class="indicator" data-index="3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>We create responsive web experiences that work seamlessly across all devices. Our team is dedicated to delivering pixel-perfect designs with smooth interactions and optimal performance.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Responsive Design</h3>
+                    <p>Beautiful layouts that adapt to any screen size</p>
+                </div>
+                <div class="service-card">
+                    <h3>Interactive Features</h3>
+                    <p>Smooth animations and engaging user interactions</p>
+                </div>
+                <div class="service-card">
+                    <h3>Performance</h3>
+                    <p>Fast-loading pages optimized for all devices</p>
+                </div>
+                <div class="service-card">
+                    <h3>Accessibility</h3>
+                    <p>Inclusive design that works for everyone</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Ready to start your next project?</p>
+            <button class="cta-button">Contact Us</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Gushwork. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
